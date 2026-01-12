@@ -1,0 +1,9 @@
+{
+  "name": "GAIA: Voice of Earth",
+  "description": "An interactive, intelligent planetary interface allowing you to converse with Gaia using Gemini Live API and Grounding tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
